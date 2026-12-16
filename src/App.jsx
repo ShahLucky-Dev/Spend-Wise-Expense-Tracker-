@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./SpendWise.css";
+import "./app.css";
 
 function App() {
   const [title, setTitle] = useState("");
